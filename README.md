@@ -10,9 +10,6 @@ We will use Java to implement various data structures and algorithms.
 Clone the repository to your local machine and run `Main.java` to make sure everything is set up correctly. If you don't know what this means or you need help, please reach out to me for assistance.
 
 
-- Week 1: (lab01, lab02)
-- Week 2: (lab03)
-- Week 3: (lab04)
-- Week 4: (lab05, lab06)
-- Week 5: (lab07)
-- Week 6: (lab08)
+
+https://github.com/user-attachments/assets/e9cd424a-99a8-4b52-bdc9-2f1bb6544807
+
